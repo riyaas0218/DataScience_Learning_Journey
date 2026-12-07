@@ -90,7 +90,7 @@ INSERT INTO emp VALUES
    select emp_id,emp_name,dept_name from emp full outer join dept  on emp.dept_id = dept.dept_id;
 
    --Four table connection
-
+  select * from emp;
 SELECT
     e.emp_id,
     e.emp_name,
