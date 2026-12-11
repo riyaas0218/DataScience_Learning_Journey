@@ -1,4 +1,5 @@
 
+
 CREATE TABLE locations (
     location_id INT PRIMARY KEY,
     location_name VARCHAR(50),
@@ -107,4 +108,41 @@ INNER JOIN project p
     ON e.project_id = p.project_id
 INNER JOIN locations l
     ON d.location_id = l.location_id;
+
+
+
+
+
+
+
+
+
+
+
+
+
+select * from emp;
+select * from project;
+select * from dept;
+select * from locations;
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
  
