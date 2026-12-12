@@ -1,0 +1,47 @@
+# Environment variables and secrets
+.env
+**/.env
+*.local.env
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Raw datasets
+data/raw/*
+!data/raw/README.md
+
+# Processed datasets
+data/processed/*
+!data/processed/README.md
+
+# Feature datasets
+data/features/*
+!data/features/README.md
+
+# Machine learning artifacts
+models/*.pkl
+models/*.joblib
+models/*.h5
+models/*.pt
+models/*.onnx
+
+# Logs
+logs/*
+!logs/README.md
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
