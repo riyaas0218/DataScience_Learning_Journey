@@ -1,0 +1,13 @@
+
+pandas
+numpy
+sqlalchemy
+mysql-connector-python
+matplotlib
+seaborn
+scipy
+scikit-learn
+statsmodels
+python-dotenv
+openpyxl
+jupyter
